@@ -1,0 +1,33 @@
+{
+  "name": "@monorepo/desktop",
+  "version": "1.0.0",
+  "description": "Electron desktop app for the monorepo",
+  "main": "dist/main.js",
+  "homepage": "./",
+  "scripts": {
+    "dev": "concurrently \"yarn dev:vite\" \"wait-on http://localhost:5173 && yarn dev:electron\"",
+    "dev:vite": "vite",
+    "dev:electron": "electron .",
+    "build": "yarn build:vite && yarn build:electron",
+    "build:vite": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "preview": "vite preview",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "electron-store": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.1.1",
+    "electron": "^27.1.3",
+    "electron-builder": "^24.6.4",
+    "concurrently": "^8.2.2",
+    "wait-on": "^7.2.0",
+    "typescript": "^5.3.0",
+    "vite": "^4.5.0"
+  }
+}
