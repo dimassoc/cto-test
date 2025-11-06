@@ -1,0 +1,7 @@
+{
+  "nas_path": "\\\\NAS\\notes-attachments",
+  "thumbnail_subdir": "thumbnails",
+  "max_attachment_size_mb": 50,
+  "bind_address": "0.0.0.0:8000",
+  "cors_origins": ["http://localhost:3000"]
+}
